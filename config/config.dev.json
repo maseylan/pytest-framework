@@ -1,0 +1,40 @@
+{
+  "environment": "development",
+  "base_url": "https://devexample.id/web",
+  "api_base_url": "https://api.dev.example.com",
+  "browser": "chromium",
+  "headless": false,
+  "slow_mo": 500,
+  "timeout": 30000,
+  "navigation_timeout": 60000,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+  "test_user_email": "test@dev.example.com",
+  "test_user_password": "DevTest123!",
+  "test_admin_email": "admin@dev.example.com",
+  "test_admin_password": "AdminDev123!",
+  "api_key": "dev-api-key-12345",
+  "retry_attempts": 3,
+  "retry_delay": 1000,
+  "parallel_workers": 1,
+  "screenshot_on_failure": true,
+  "video_on_failure": false,
+  "trace_on_failure": true,
+  "log_level": "DEBUG",
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "test_dev",
+    "user": "dev_user",
+    "password": "dev_password"
+  },
+  "features": {
+    "login": true,
+    "checkout": true,
+    "payment": false,
+    "admin_panel": true
+  }
+}

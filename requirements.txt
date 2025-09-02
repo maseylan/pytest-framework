@@ -1,0 +1,13 @@
+pytest==8.3.2
+playwright==1.45.0
+pytest-playwright==0.5.1
+pytest-html==4.1.1
+pytest-xdist==3.6.1
+pytest-timeout==2.3.1
+pytest-rerunfailures==14.0
+allure-pytest==2.13.5
+python-dotenv==1.0.1
+faker==25.8.0
+pandas==2.2.2
+requests==2.32.3
+jsonschema==4.23.0
